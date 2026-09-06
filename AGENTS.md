@@ -130,15 +130,16 @@ Team: **SignalX**, Chandigarh University. Problem Statement 6.
 | **Relationship graph** | `graph.py` | Done — neighbourhood, path, clusters, connectors |
 | **API + dashboard** | `api.py`, `static/` | Done — one process, no build step |
 | Agent memory | `memory.py` | Done — mem0 + Ollama, fully local |
-| Section 63 PDF export | — | Manifest data ready; PDF not written |
+| Section 63 PDF export | `report.py` | Done — `sutra export`, Part A + findings annexure |
 | Access control / audit log | — | Not started (deck promises it) |
+| Published | GitHub | https://github.com/harmless-bot/sutra · CI green |
 
 Rules: TEL-01, 02, 05, 06, 07 · FIN-01…05, 08, 09, 10 · SOC-01, 02, 04.
 
 ### Deck deliverables vs reality
 
-Slide 5 promises seven outcomes. Six are now real. Missing: **access control and
-action logging**. Do not claim it in the demo.
+Slide 5 promises seven outcomes. **Six are real.** Missing: **access control and
+action logging** — do not claim it in the demo.
 
 ### Known limitation: broker detection
 
