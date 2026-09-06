@@ -1,0 +1,23 @@
+SUTRA — Unified digital-footprint analytics for cybercrime investigation
+Copyright 2026 Team SignalX, Chandigarh University
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+---
+
+All data in this repository is SYNTHETIC. Identifiers are drawn from reserved,
+non-routable ranges (MSISDN +91 9000x, IMSI MCC 001, IMEI TAC 99, IFSC SYNB0)
+and correspond to no real subscriber, account, device or person.
+
+This is defensive law-enforcement tooling built for an authorised hackathon.
+It detects fraud; it does not enable it.
