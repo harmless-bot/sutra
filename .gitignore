@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Agent memory — local vector store, machine-specific, not shared state
+.sutra/
+
+# Evidence vault — regenerable, and blobs are write-protected copies that
+# git cannot update cleanly. Regenerate with: sutra generate && sutra ingest
+data/vault/
+
+# Generated evidence bundle. Committing it is optional: it is fully
+# reproducible from the fixed seed in synth/narrative.py, so the repo stays
+# small if it is left out. Delete this line if you want the demo bundle
+# checked in so judges can inspect the inputs without running anything.
+data/evidence/
+
+# macOS
+.DS_Store
+
+# Generated exhibit packs and snapshots (reproducible with `sutra export`)
+exhibit_pack.pdf
+sutra_console_snapshot.html
