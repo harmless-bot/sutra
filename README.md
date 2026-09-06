@@ -1,5 +1,9 @@
 # SUTRA
 
+[![CI](https://github.com/harmless-bot/sutra/actions/workflows/ci.yml/badge.svg)](https://github.com/harmless-bot/sutra/actions/workflows/ci.yml)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+[![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/downloads/)
+
 **Unified digital-footprint analytics for Indian cybercrime investigation.**
 Telecom CDR/IPDR, bank statements and social media activity, correlated into one
 case and rendered as court-admissible output.
